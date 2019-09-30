@@ -8,7 +8,6 @@ Removes an agent from your organisation
 _`https://zingtree.com/api/agent_remove/…token…/bwinters@zingtree.com`_
 
 ```
-
 {
     "op": "agent_remove",
     "count": 1,
