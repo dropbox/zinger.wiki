@@ -1,6 +1,6 @@
 # agent_sessions
 
-Returns a JSON structure with session information for a particular agent (if -, returns all agents) and date range in ISO-8601 format (if null, returns last 30 days)
+Returns a JSON structure with session information for a particular agent (if `*`, returns all agents) and date range in ISO-8601 format (if null, returns last 30 days)
 
 Example output:
 ```
@@ -23,4 +23,4 @@ Example output:
 }
 ```
 
-Note: count returns 0 if agent field anything other than `*`
+Note: count returns 0 if agent field anything other than `*`, possible bug
