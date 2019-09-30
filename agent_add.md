@@ -1,8 +1,12 @@
 # agent_add
+> `https://zingtree.com/api/agent_add/{{apikey}}/{{agent login}}`
 
 Adds a no-login agent to your organisation, so access must be through SSO
 
-Example output:
+## Example
+
+_`https://zingtree.com/api/agent_remove/…token…/bwinters@zingtree.com`_
+
 ```
 {
     "op": "agent_add",
